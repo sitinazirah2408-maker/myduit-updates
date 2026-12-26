@@ -1,6 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
-  "apkUrl": "https://github.com/sitinazirah2408-maker/myduit-updates/releases/download/v1.0.19/MyDuit.apk",
-  "changelog": "feat(updater): configure default manifest URL and automated release publishing"
+  "versionCode": 20,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/sitinazirah2408-maker/myduit-updates/releases/download/v1.1/MyDuit.apk",
+  "sha256": "f4f391945275def81c5af6aee03c797dbb41ed5f42ebf61f0b8c5bc93dd31e44",
+  "changelog": "feat(android): strengthen security and add notification support"
 }
