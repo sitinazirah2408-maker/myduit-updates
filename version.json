@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "1.1",
   "apkUrl": "https://github.com/sitinazirah2408-maker/myduit-updates/releases/download/v1.1/MyDuit.apk",
-  "sha256": "d1462326dca1b9d63917a21f8732050a231436487baa7390da22b74e85f8e8f1",
-  "changelog": "feat(ci): add Google OAuth secret handling and SHA-1 fingerprinting to Android build workflow"
+  "sha256": "8a64123ee2704532aa7b4c81d083c7fd3088d2db8525dbaee52dd3b0771c6048",
+  "changelog": "chore(assets): add AI Studio screenshots"
 }
